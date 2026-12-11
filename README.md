@@ -1,7 +1,6 @@
 # Aston React Project
 
 *Students*:
-- Басанг Басангов (Basang Basangov) @basan17
 - Полина Гусаковская 
 - Денис Аникеев
 
